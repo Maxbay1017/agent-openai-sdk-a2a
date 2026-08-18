@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+.tmp/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+node_modules/
+dist/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Local data & agent notes
+.pytest_cache/
+.pi/
+data/snapshots/
+docs/response.txt
+docs/response_test
